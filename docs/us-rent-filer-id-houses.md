@@ -1,0 +1,14 @@
+# 20 Houses for Rent in Filer, ID (from $1,096)
+
+> Houses for Rent in Filer, ID: 20 listings, from $1,096. Median $1,987/mo. Prices in USD per month. Figures from active listings, without duplicates.
+
+## What the data shows
+
+1. Houses for Rent in Filer, ID: 20 listings, from $1,096. Median $1,987/mo. Prices in USD per month. Figures from active listings, without duplicates.
+2. What is the median rent of houses for rent in Filer, ID? There are 20 houses for rent in Filer, ID today. The median rent is $1,987 per month; 8 in 10 are between $1,186 and $2,250.
+3. How many houses for rent in Filer, ID are there? 20 active listings as of December 18, 2026, without duplicates.
+4. How much do you need to earn to rent a house in Filer, ID? About $79,500 a year before taxes, so the median rent of $1,987 takes 30% of your income.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/filer-id/houses](https://www.aptologia.com/us/rent/filer-id/houses)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
