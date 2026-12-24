@@ -1,0 +1,12 @@
+# 76 4+ Bedroom Homes for Rent in ZIP 20740 (College Park area)
+
+> 4+ Bedroom Homes for Rent in ZIP 20740 (College Park area): 76 listings, from $3,171. Median $5,688/mo. Prices in USD per month. Figures from active…
+
+## What the data shows
+
+1. What is the median rent of 4+ bedroom homes for rent in ZIP 20740 (College Park area)? There are 76 4+ bedroom homes for rent in ZIP 20740 (College Park area) today. The median rent is $5,688 per month; 8 in 10 are between $3,275 and $8,709.
+2. How many 4+ bedroom homes for rent in ZIP 20740 (College Park area) are there? 76 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/college-park-md/20740/4-bedrooms](https://www.aptologia.com/us/rent/college-park-md/20740/4-bedrooms)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
